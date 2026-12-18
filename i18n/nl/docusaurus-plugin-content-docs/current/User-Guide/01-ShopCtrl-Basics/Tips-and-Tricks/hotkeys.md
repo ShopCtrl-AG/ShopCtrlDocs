@@ -80,6 +80,10 @@ Link naar een specifieke order: `https://{your-shopctrl-domain}?tab=Order|4923`
 
 Als uw collega deze link opent, wordt het platform in een nieuw venster gestart en gaat het direct naar die specifieke order.
 
+:::tip
+Kent u alleen het ordernummer, offertenummer of de verzendcode, en niet het ID? Zie [Links op order-, offerte- of verzendcode](/docs/links-by-code).
+:::
+
 
 ### Link naar een specifiek onderdeel van een detailpagina {#link-to-a-specific-topic-on-a-detail-page}
 

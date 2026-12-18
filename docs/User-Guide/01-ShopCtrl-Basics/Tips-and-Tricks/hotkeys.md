@@ -80,6 +80,10 @@ Link to specific order: `https://{your-shopctrl-domain}?tab=Order|4923`
 
 When your colleague opens this link, it will launch the platform in a new window and navigate directly to that specific order.
 
+:::tip
+Only know the order number, offer number or shipping code, not the ID? See [Links by Order, Offer or Shipping Code](/docs/links-by-code).
+:::
+
 
 ### Link to a Specific Topic on a Detail Page
 
